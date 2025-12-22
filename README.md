@@ -84,7 +84,7 @@ This algorithm enables reliable people counting and ensures demographic predicti
 -NVIDIA Jetson Nano
 
 
-#mProject Structure
+# Project Structure
 
 project/
 │── project4_update.py
@@ -116,7 +116,7 @@ python project4_update.py
 
 
 # Demo Video:
-https://github.com/user-attachments/assets/dbe51172-466f-49de-80d4-0f23b868f8e9
+https://github.com/user-attachments/assets/139440f7-43e0-4a6a-ae4c-fcd783a04bd6
 
 # Limitations:
 -Accuracy depends on lighting and face visibility
