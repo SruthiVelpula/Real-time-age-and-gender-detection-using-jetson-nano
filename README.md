@@ -113,6 +113,8 @@ python project4_update.py
 -Centroid-based tracking with IDs
 -Age and gender prediction
 -Real-time output visualization
+# Demo Video:
+https://github.com/user-attachments/assets/dbe51172-466f-49de-80d4-0f23b868f8e9
 
 # Limitations:
 -Accuracy depends on lighting and face visibility
