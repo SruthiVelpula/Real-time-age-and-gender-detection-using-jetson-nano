@@ -119,9 +119,12 @@ python project4_update.py
  https://github.com/user-attachments/assets/fc2c43cb-90cf-411a-ae2a-e469875df1fc 
 
 # Limitations:
--Accuracy depends on lighting and face visibility
--Occlusions may affect tracking
--Age prediction is approximate
+-Accuracy depends on lighting and face visibility 
+
+-Occlusions may affect tracking /
+
+-Age prediction is approximate /
+
 -Designed primarily for controlled environments
 
 # Future Enhancements:
