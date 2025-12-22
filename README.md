@@ -76,11 +76,17 @@ This algorithm enables reliable people counting and ensures demographic predicti
 
 # Technologies Used:
 -Python
+
 -OpenCV
+
 -NumPy
+
 -Haar Cascade Classifier
+
 -Deep Learning (Caffe – AgeNet & GenderNet)
+
 -OpenCV DNN module
+
 -NVIDIA Jetson Nano
 
 
@@ -88,13 +94,21 @@ This algorithm enables reliable people counting and ensures demographic predicti
 
 project/
 │── project4_update.py
+
 │── README.md
+
 │── models/
+
 │   ├── age_deploy.prototxt
+
 │   ├── age_net.caffemodel
+
 │   ├── gender_deploy.prototxt
+
 │   ├── gender_net.caffemodel
+
 │── demo/
+
 │   └── demo_video.mp4
 
 How to Run the Project
@@ -112,9 +126,13 @@ python project4_update.py
 
 # Video Demonstrates:
 -Live video capture
+
 -Face detection
+
 -Centroid-based tracking with IDs
+
 -Age and gender prediction
+
 -Real-time output visualization
 
 
@@ -124,20 +142,20 @@ python project4_update.py
 # Limitations:
 -Accuracy depends on lighting and face visibility 
 
--Occlusions may affect tracking /
+-Occlusions may affect tracking 
 
--Age prediction is approximate /
+-Age prediction is approximate 
 
 -Designed primarily for controlled environments
 
 # Future Enhancements:
--Replace Haar Cascade with CNN-based face detection /
+-Replace Haar Cascade with CNN-based face detection 
 
--Integrate advanced tracking (DeepSORT) /
+-Integrate advanced tracking (DeepSORT) 
 
--Store demographic data in a database /
+-Store demographic data in a database 
 
--Deploy as a real-time airport monitoring dashboard /
+-Deploy as a real-time airport monitoring dashboard 
 
 -Improve performance in crowded scenes
 
