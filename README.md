@@ -1,4 +1,6 @@
-###Problem Statement:
+# REAL TIME AGE AND GENDER DETECTION USING JETSON-NANO
+
+### Problem Statement:
 
 Airports handle large volumes of passengers, making manual security monitoring inefficient and error-prone. Existing systems often lack real-time automated demographic analysis, and cloud-based solutions introduce latency, bandwidth costs, and privacy concerns.
 There is a need for a fast, reliable, edge-based AI system that can:
@@ -8,7 +10,7 @@ Operate with low latency
 Preserve data privacy by avoiding cloud processing
 This project addresses these challenges by implementing a Jetson Nano–based real-time age and gender detection system for airport security applications
 
-##Project Objectives:
+## Project Objectives:
 
 Design a real-time system to detect passenger age and gender
 Implement an edge-based AI solution using Jetson Nano
@@ -16,7 +18,7 @@ Reduce latency and privacy risks by avoiding cloud processing
 Support airport security and crowd monitoring use cases
 Demonstrate a scalable and practical computer vision pipeline
 
-##System Architecture:
+## System Architecture:
 
 The system follows the pipeline below:
 Input: USB camera captures live video frames
@@ -29,9 +31,8 @@ GenderNet → Male / Female
 AgeNet → Age range bucket
 Output: Displays bounding box, ID, age, gender, and people count on live video
 
-##Workflow:
+## Workflow:
 
-Workflow
 Capture live video frames using a USB camera
 Detect faces using Haar Cascade classifier
 Apply centroid tracking to track faces across frames
@@ -41,7 +42,7 @@ Preprocess face images to 227 × 227 input size
 Perform age and gender prediction using deep learning models
 Display bounding boxes, ID, age, gender, and people count on live video
 
-##Models Used
+# Models Used
 
 --AgeNet
 Purpose: Predict age range
@@ -57,7 +58,7 @@ Framework: Caffe
 Execution: OpenCV DNN module
 Both models are pre-trained Caffe-based models, optimized for real-time inference on Jetson Nano 
 
-Centroid Tracking Algorithm
+# Centroid Tracking Algorithm
 Centroid tracking is a lightweight object tracking algorithm used to track detected faces across consecutive video frames.
 Algorithm Explanation
 The centroid (center point) of each face bounding box is calculated
@@ -66,14 +67,14 @@ If a matching centroid is found within a distance threshold, the same ID is reta
 If no match is found, a new ID is assigned
 Prevents counting the same person multiple times
 
-Why Centroid Tracking?
+# Why Centroid Tracking?
 Computationally efficient
 Suitable for real-time edge devices
 Simple to implement
 Effective for moderate movement scenarios
 This algorithm enables reliable people counting and ensures demographic predictions remain associated with the correct individual
 
-Technologies Used:
+# Technologies Used:
 -Python
 -OpenCV
 -NumPy
@@ -83,7 +84,7 @@ Technologies Used:
 -NVIDIA Jetson Nano
 
 
-Project Structure
+#mProject Structure
 
 project/
 │── project4_update.py
@@ -99,35 +100,35 @@ project/
 How to Run the Project
 python project4_update.py
 
-Results
+# Results
 -Real-time face detection and tracking
 -Accurate gender and age range prediction
 -Reliable people counting using centroid tracking
 -Low-latency edge-based performance
 -Clear visualization of demographic information
 
-Video Demonstrates:
+# Video Demonstrates:
 -Live video capture
 -Face detection
 -Centroid-based tracking with IDs
 -Age and gender prediction
 -Real-time output visualization
 
-Limitations:
+# Limitations:
 -Accuracy depends on lighting and face visibility
 -Occlusions may affect tracking
 -Age prediction is approximate
 -Designed primarily for controlled environments
 
-Future Enhancements:
+# Future Enhancements:
 -Replace Haar Cascade with CNN-based face detection
 -Integrate advanced tracking (DeepSORT)
 -Store demographic data in a database
 -Deploy as a real-time airport monitoring dashboard
 -Improve performance in crowded scenes
 
-Authors
+# Authors
 Sruthi Velpula
 
-License:
+# License:
 This project is developed for academic purposes only.
