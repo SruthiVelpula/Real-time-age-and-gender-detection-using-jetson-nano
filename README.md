@@ -116,7 +116,7 @@ python project4_update.py
 
 
 # Demo Video:
-https://github.com/user-attachments/assets/139440f7-43e0-4a6a-ae4c-fcd783a04bd6
+ https://github.com/user-attachments/assets/fc2c43cb-90cf-411a-ae2a-e469875df1fc 
 
 # Limitations:
 -Accuracy depends on lighting and face visibility
