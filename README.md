@@ -101,13 +101,12 @@ How to Run the Project
 python project4_update.py
 
 # Results
--Real-time face detection and tracking /
+-Real-time face detection and tracking 
 
--Accurate gender and age range prediction /
+-Accurate gender and age range prediction 
 
--Reliable people counting using centroid tracking /
-
--Low-latency edge-based performance /
+-Reliable people counting using centroid tracking 
+-Low-latency edge-based performance 
 
 -Clear visualization of demographic information
 
