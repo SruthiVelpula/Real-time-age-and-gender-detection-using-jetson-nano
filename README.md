@@ -101,10 +101,14 @@ How to Run the Project
 python project4_update.py
 
 # Results
--Real-time face detection and tracking
--Accurate gender and age range prediction
--Reliable people counting using centroid tracking
--Low-latency edge-based performance
+-Real-time face detection and tracking /
+
+-Accurate gender and age range prediction /
+
+-Reliable people counting using centroid tracking /
+
+-Low-latency edge-based performance /
+
 -Clear visualization of demographic information
 
 # Video Demonstrates:
@@ -128,10 +132,14 @@ python project4_update.py
 -Designed primarily for controlled environments
 
 # Future Enhancements:
--Replace Haar Cascade with CNN-based face detection
--Integrate advanced tracking (DeepSORT)
--Store demographic data in a database
--Deploy as a real-time airport monitoring dashboard
+-Replace Haar Cascade with CNN-based face detection /
+
+-Integrate advanced tracking (DeepSORT) /
+
+-Store demographic data in a database /
+
+-Deploy as a real-time airport monitoring dashboard /
+
 -Improve performance in crowded scenes
 
 # Authors
